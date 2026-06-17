@@ -1,6 +1,6 @@
 # German CEFR Word List — Project Plan & PRD
 
-A reproducible pipeline that turns the **Leipzig `deu_news` frequency list** (CC BY 4.0) into a **CEFR‑leveled German lemma list** (`lemma → A1…C2`), cleanly licensed for **commercial** use and ready to publish on GitHub.
+A reproducible pipeline that turns the **Hermit Dave FrequencyWords list** (MIT) into a **CEFR‑leveled German lemma list** (`lemma → A1…C2`), cleanly licensed for **commercial** use and ready to publish on GitHub.
 
 ---
 
@@ -9,9 +9,9 @@ A reproducible pipeline that turns the **Leipzig `deu_news` frequency list** (CC
 **Goal.** Produce `german_cefr_wordlist.{csv,json}` — one row per German lemma with a CEFR level (A1, A2, B1, B2, C1, C2).
 
 **Why this is clean for commercial use.**
-- The **word selection and frequency order** come from the Leipzig Corpora Collection, licensed **CC BY 4.0**.
+- The **word selection and frequency order** come from the Hermit Dave FrequencyWords project, licensed **MIT**.
 - The **CEFR level annotations are your own derived work** (produced by your algorithm + model).
-- Result: you may publish and sell, provided you **attribute Leipzig** and add a **disclaimer**.
+- Result: you may publish and sell, provided you **attribute Hermit Dave** and add the MIT license notice.
 
 ---
 
@@ -62,7 +62,7 @@ Phase 3  License & publish docs + LICENSE + attribution + GitHub release       �
 
 ## 5. Phase 0 — Data prep (COMPLETED)
 
-**Input.** Leipzig `de_full.txt` (surface forms + frequencies).
+**Input.** Hermit Dave `de_full.txt` (surface forms + frequencies).
 
 **Implementation.** `scripts/phase0_prep.py`
 1. Lemmatizes surface forms using spaCy `de_core_news_lg`.
@@ -126,7 +126,7 @@ Output format: lemma <TAB> level
 
 ## 9. Phase 3 — License & publish
 
-- **Dataset**: CC BY 4.0
+- **Dataset**: MIT
 - **Code**: MIT
 - **Required Files**: `README.md`, `LICENSE`, `data/`, `scripts/`.
 
