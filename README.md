@@ -1,6 +1,6 @@
 # German CEFR Word List
 
-A reproducible pipeline that turns the Leipzig deu_news frequency list into a CEFR-leveled German lemma list.
+A reproducible pipeline that turns the Hermit Dave FrequencyWords list into a CEFR-leveled German lemma list.
 
 ## Overview
 
@@ -30,5 +30,5 @@ This project provides a clean, commercially-usable list of German lemmas with th
 
 ## Licensing
 
-- Dataset: CC BY 4.0 (requires attribution to Leipzig Corpora Collection)
+- Dataset: Based on [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (MIT License, Copyright (c) 2016 Hermit Dave)
 - Code: MIT
